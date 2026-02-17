@@ -1,0 +1,27 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java / Maven
+autoflex-api/target/
+*.class
+*.jar
+*.war
+
+# Node
+autoflex-ui/node_modules/
+autoflex-ui/dist/
+
+# Cypress
+autoflex-ui/cypress/screenshots/
+autoflex-ui/cypress/videos/
+autoflex-ui/cypress/downloads/
+
+# Environment
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
